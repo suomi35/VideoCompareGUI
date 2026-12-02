@@ -17,6 +17,8 @@ public struct Settings: Codable, Equatable {
     public var displayNumber = ""            // -n
     public var font = "auto"                 // -g  auto | scp | sarasa | path
     public var verbose = false               // -v
+    public var optionsFile = ""              // -o
+    public var noAutoOptionsFile = false     // --no-auto-options-file
 
     // MARK: Display
     public var mode = "split"                // -m  split | vstack | hstack
@@ -68,6 +70,21 @@ public struct Settings: Codable, Equatable {
     public var scopeHeight = "256"
     public var scopeNoTop = false            // --scope-notop
     public var scopeColorMode = ""           // --scope-color-mode
+}
+
+extension Settings {
+    /// Decodes saved settings, filling any keys missing from older saves with
+    /// their defaults (synthesized Codable would otherwise fail outright and
+    /// discard everything the user had set whenever a new option is added).
+    public static func decodeLenient(from data: Data) -> Settings? {
+        guard let saved = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let defaultsData = try? JSONEncoder().encode(Settings()),
+              var merged = try? JSONSerialization.jsonObject(with: defaultsData) as? [String: Any]
+        else { return nil }
+        merged.merge(saved) { _, new in new }
+        guard let mergedData = try? JSONSerialization.data(withJSONObject: merged) else { return nil }
+        return try? JSONDecoder().decode(Settings.self, from: mergedData)
+    }
 }
 
 public struct RecentPair: Codable, Equatable, Identifiable {

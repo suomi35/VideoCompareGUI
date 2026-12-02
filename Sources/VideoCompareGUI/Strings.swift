@@ -15,6 +15,7 @@ public final class Strings {
         public static let aspect: LocalizedStringKey = "section.aspect"
         public static let colorimetry: LocalizedStringKey = "section.colorimetry"
         public static let layout: LocalizedStringKey = "section.layout"
+        public static let optionsFile: LocalizedStringKey = "section.optionsFile"
         public static let output: LocalizedStringKey = "section.output"
         public static let playback: LocalizedStringKey = "section.playback"
         public static let scaling: LocalizedStringKey = "section.scaling"
@@ -67,6 +68,7 @@ public final class Strings {
         public static let libvmafOptions: LocalizedStringKey = "field.libvmafOptions"
         public static let mode: LocalizedStringKey = "field.mode"
         public static let noAutoFilters: LocalizedStringKey = "field.noAutoFilters"
+        public static let optionsFile: LocalizedStringKey = "field.optionsFile"
         public static let output: LocalizedStringKey = "field.output"
         public static let rightPeakNits: LocalizedStringKey = "field.rightPeakNits"
         public static let scopeColorMode: LocalizedStringKey = "field.scopeColorMode"
@@ -141,6 +143,8 @@ public final class Strings {
         public static let scopeSize: LocalizedStringKey = "help.scopeSize"
         public static let timeShift: LocalizedStringKey = "help.timeShift"
         public static let toneMapMode: LocalizedStringKey = "help.toneMapMode"
+        public static let noAutoOptionsFile: LocalizedStringKey = "help.noAutoOptionsFile"
+        public static let optionsFile: LocalizedStringKey = "help.optionsFile"
         public static let uiScale: LocalizedStringKey = "help.uiScale"
         public static let vectorscopeOptions: LocalizedStringKey = "help.vectorscopeOptions"
         public static let verbose: LocalizedStringKey = "help.verbose"
@@ -209,6 +213,7 @@ public final class Strings {
         public static let scopeColorMode: LocalizedStringKey = "placeholder.scopeColorMode"
         public static let selectVideos: LocalizedStringKey = "placeholder.selectVideos"
         public static let timeShift: LocalizedStringKey = "placeholder.timeShift"
+        public static let optionsFile: LocalizedStringKey = "placeholder.optionsFile"
         public static let uiScale: LocalizedStringKey = "placeholder.uiScale"
         public static let vectorscopeOptions: LocalizedStringKey = "placeholder.vectorscopeOptions"
         public static let waveformOptions: LocalizedStringKey = "placeholder.waveformOptions"
@@ -230,6 +235,7 @@ public final class Strings {
         public static let subtractionMode: LocalizedStringKey = "toggle.subtractionMode"
         public static let tenBit: LocalizedStringKey = "toggle.tenBit"
         public static let vectorscopeWindow: LocalizedStringKey = "toggle.vectorscopeWindow"
+        public static let noAutoOptionsFile: LocalizedStringKey = "toggle.noAutoOptionsFile"
         public static let verbose: LocalizedStringKey = "toggle.verbose"
         public static let waveformWindow: LocalizedStringKey = "toggle.waveformWindow"
     }
@@ -239,6 +245,7 @@ public final class Strings {
         public static let about: LocalizedStringKey = "menu.about"
         public static let chooseLeft: LocalizedStringKey = "menu.choose.left"
         public static let chooseRight: LocalizedStringKey = "menu.choose.right"
+        public static let chooseOptionsFile: LocalizedStringKey = "button.chooseOptionsFile"
         public static let clear: LocalizedStringKey = "menu.clear"
         public static let clearFiles: LocalizedStringKey = "button.clearFiles"
         public static let clearRecents: LocalizedStringKey = "button.clearRecents"
@@ -303,5 +310,6 @@ public final class Strings {
     public struct Panel {
         public static let chooseLeftVideo: LocalizedStringKey = "panel.chooseLeftVideo"
         public static let chooseRightVideo: LocalizedStringKey = "panel.chooseRightVideo"
+        public static let chooseOptionsFile: LocalizedStringKey = "panel.chooseOptionsFile"
     }
 }

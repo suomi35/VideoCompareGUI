@@ -141,6 +141,17 @@ public enum SelfTest {
             check("aspect lock", containsPair(a, "-k", "window"))
         }
 
+        // 16. Options file.
+        do {
+            var s = Settings()
+            s.optionsFile = "/tmp/my settings.opt"
+            s.noAutoOptionsFile = true
+            let a = args(s)
+            check("options file", containsPair(a, "-o", "/tmp/my settings.opt"))
+            check("no auto options file", a.contains("--no-auto-options-file"))
+            check("options file before inputs", a.firstIndex(of: "-o")! < a.firstIndex(of: "l.mp4")!)
+        }
+
         return failures
     }
 }

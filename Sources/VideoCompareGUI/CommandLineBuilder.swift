@@ -8,6 +8,10 @@ public enum CommandLineBuilder {
         var args: [String] = []
         let s = settings
 
+        // MARK: Options file
+        addIfNonEmpty(&args, "-o", s.optionsFile)
+        if s.noAutoOptionsFile { args += ["--no-auto-options-file"] }
+
         // MARK: General
         if s.fullscreen { args += ["-u"] }
         if s.highDPI { args += ["-d"] }

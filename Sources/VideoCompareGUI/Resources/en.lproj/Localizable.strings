@@ -18,6 +18,7 @@
 "section.aspect" = "Aspect";
 "section.colorimetry" = "Colorimetry";
 "section.layout" = "Layout";
+"section.optionsFile" = "Options File";
 "section.output" = "Output";
 "section.playback" = "Playback";
 "section.scaling" = "Scaling";
@@ -55,6 +56,7 @@
 "field.libvmafOptions" = "libvmaf Options";
 "field.mode" = "Mode";
 "field.noAutoFilters" = "No Auto Filters";
+"field.optionsFile" = "Options File";
 "field.output" = "Output";
 "field.rightPeakNits" = "Right Peak Nits";
 "field.scopeColorMode" = "Scope Color Mode";
@@ -127,6 +129,8 @@
 "help.toggle.vectorscopeWindow" = "Open always-on-top vectorscope scopes window";
 "help.toggle.waveformWindow" = "Open always-on-top waveform scopes window";
 "help.toneMapMode" = "Tone mapping mode";
+"help.noAutoOptionsFile" = "Do not read options from 'video-compare.opt' automatically";
+"help.optionsFile" = "Read additional command-line options from a file (contents are inserted before other arguments)";
 "help.uiScale" = "User-interface scale factor";
 "help.vectorscopeOptions" = "Vectorscope options string";
 "help.verbose" = "Enable verbose output, including information such as library versions and rendering details";
@@ -184,6 +188,7 @@
 "toggle.subtractionMode" = "Subtraction Mode";
 "toggle.tenBit" = "10-bit";
 "toggle.vectorscopeWindow" = "Show Window";
+"toggle.noAutoOptionsFile" = "Ignore video-compare.opt";
 "toggle.verbose" = "Verbose";
 "toggle.waveformWindow" = "Show Window";
 
@@ -222,6 +227,7 @@
 /* --- Button labels (inline in AppEntry) --- */
 "button.chooseLeft" = "Choose Left Video…";
 "button.chooseRight" = "Choose Right Video…";
+"button.chooseOptionsFile" = "Choose…";
 "button.clearFiles" = "Clear Files";
 "button.ok" = "OK";
 "button.rescan" = "Re-scan";
@@ -262,6 +268,7 @@
 "placeholder.scopeColorMode" = "e.g. rgb,luma";
 "placeholder.selectVideos" = "Select two videos to build the command…";
 "placeholder.timeShift" = "e.g. 0.150, x1.04+0.1";
+"placeholder.optionsFile" = "none";
 "placeholder.uiScale" = "default: 1.0";
 "placeholder.vectorscopeOptions" = "e.g. mode=color4:graticule=green";
 "placeholder.waveformOptions" = "e.g. graticule=orange:display=stack";
@@ -272,3 +279,4 @@
 /* --- Panel File Picker --- */
 "panel.chooseLeftVideo" = "Choose Left Video";
 "panel.chooseRightVideo" = "Choose Right Video";
+"panel.chooseOptionsFile" = "Choose Options File";

@@ -53,6 +53,14 @@ struct GeneralTabView: View {
                     .frame(maxWidth: .infinity, alignment: .trailing)
                 }
             }
+            Section(Strings.Section.optionsFile) {
+                FieldRow(label: Strings.Field.optionsFile, help: Strings.Help.optionsFile) {
+                    TextField(Strings.Placeholder.optionsFile, text: $model.settings.optionsFile)
+                        .textFieldStyle(.roundedBorder)
+                    Button(Strings.Button.chooseOptionsFile) { model.pickOptionsFile() }
+                }
+                Toggle(Strings.Toggle.noAutoOptionsFile, isOn: $model.settings.noAutoOptionsFile).help(Strings.Help.noAutoOptionsFile)
+            }
             Section(Strings.Field.output) {
                 Toggle(Strings.Toggle.verbose, isOn: $model.settings.verbose).help(Strings.Help.verbose)
             }

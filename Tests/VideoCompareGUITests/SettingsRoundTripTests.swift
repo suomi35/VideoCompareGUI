@@ -13,6 +13,16 @@ final class SettingsRoundTripTests: XCTestCase {
         XCTAssertEqual(decoded, s)
     }
 
+    func testLenientDecodeFillsMissingKeys() throws {
+        // A save from an older build that lacks newer keys keeps its values.
+        let old = #"{"highDPI": true, "filtersBoth": "scale=2:2"}"#.data(using: .utf8)!
+        let decoded = try XCTUnwrap(Settings.decodeLenient(from: old))
+        XCTAssertTrue(decoded.highDPI)
+        XCTAssertEqual(decoded.filtersBoth, "scale=2:2")
+        XCTAssertEqual(decoded.optionsFile, "")
+        XCTAssertFalse(decoded.noAutoOptionsFile)
+    }
+
     func testDefaultsDecode() throws {
         let s = Settings()
         let data = try JSONEncoder().encode(s)

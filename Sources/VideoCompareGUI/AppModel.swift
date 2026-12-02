@@ -96,6 +96,17 @@ public final class AppModel: ObservableObject {
         }
     }
 
+    public func pickOptionsFile() {
+        let panel = NSOpenPanel()
+        panel.title = String(localized: "panel.chooseOptionsFile")
+        panel.allowsMultipleSelection = false
+        panel.canChooseDirectories = false
+        panel.canChooseFiles = true
+        if panel.runModal() == .OK, let url = panel.url {
+            settings.optionsFile = url.path
+        }
+    }
+
     public func setFile(_ path: String, for side: Side) {
         switch side {
         case .left: leftFile = path
@@ -235,7 +246,7 @@ public final class AppModel: ObservableObject {
 
     private static func loadSettings(from defaults: UserDefaults) -> Settings {
         guard let data = defaults.data(forKey: "settings"),
-              let settings = try? JSONDecoder().decode(Settings.self, from: data)
+              let settings = Settings.decodeLenient(from: data)
         else {
             return Settings()
         }
