@@ -57,7 +57,7 @@ jobs:
         run: ./make_app.sh
 
       - name: Upload arm64 DMG
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: video-compare-gui-arm64-dmg
           path: build/Video-Compare-GUI-arm64.dmg
@@ -102,7 +102,7 @@ jobs:
         run: ./make_app.sh
 
       - name: Upload x86_64 DMG
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: video-compare-gui-x86_64-dmg
           path: build/Video-Compare-GUI-x86_64.dmg
@@ -129,19 +129,19 @@ jobs:
           echo "build=$BUILD" >> "$GITHUB_OUTPUT"
 
       - name: Download arm64 DMG
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: video-compare-gui-arm64-dmg
           path: build/
 
       - name: Download x86_64 DMG
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: video-compare-gui-x86_64-dmg
           path: build/
 
       - name: Create release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ steps.version.outputs.version }}
           name: ${{ steps.version.outputs.version }}
