@@ -85,7 +85,7 @@
 "help.copyOutput" = "Copy the captured output of the last run";
 "help.copyToClipboard" = "Copy to clipboard";
 "help.decoder" = "FFmpeg video decoder name";
-"help.decoder.both" = "FFmpeg video decoder name for both sides, specified as [type?][:options?] (e.g. ':strict=unofficial', ':strict=-2' or 'vvc:strict=experimental')";
+"help.decoder.both" = "FFmpeg video decoder name for both sides, specified as [type?][:options?] (e.g. ':strict=unofficial', ':strict=-2', 'vvc:strict=experimental' or ':threads=4')";
 "help.decoder.left" = "Left FFmpeg video decoder name, specified as [type?][:options?] (e.g. ':strict=-2,trust_dec_pts=1' or 'h264:trust_dec_pts=1,rewrite_duration=1')";
 "help.decoder.right" = "Right FFmpeg video decoder name, specified as [type?][:options?] (e.g. ':rewrite_duration=1')";
 "help.demuxer" = "Left FFmpeg video demuxer name";
@@ -115,7 +115,7 @@
 "help.scopeNoTop" = "Disable always-on top";
 "help.scopeSize" = "Scope resolution (W×H)";
 "help.swap.left.right" = "Swap left and right (⇧⌘X)";
-"help.timeShift" = "Time shift between the two inputs, in seconds";
+"help.timeShift" = "Shift the time stamps of the right video by a time offset, optionally with a multiplier (e.g. 0.150, -0.1, x1.04+0.1, x25.025/24-1:30.5)";
 "help.toggle.bilinearTexture" = "Toggle bilinear video texture interpolation, replacing nearest-neighbor filtering.";
 "help.toggle.fastAlignment" = "Toggle fast bilinear scaling for aligning input source resolutions, replacing high-quality bicubic and chroma-accurate interpolation";
 "help.toggle.fullscreen" = "Start in fullscreen mode (desktop fullscreen without changing display mode/refresh rate)";
